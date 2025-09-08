@@ -1,0 +1,14 @@
+Win + R + CMD
+npx create-expo nome_do_projeto -t
+cd nome_do_projeto
+npx expo install react-dom react-native-web @expo/metro-runtime
+ATUALIZAR A VERSÃO DO REACT NATIVE
+npm install react-native@0.79.5
+npm install expo
+REACT NAVIGATION
+npm install @react-navigation/native
+npx expo install react-native-screens react-native-safe-area-context react-native-gesture-handler react-native-reanimated react-native-vector-icons
+npm install @react-navigation/native-stack
+code .
+npx expo start
+w
